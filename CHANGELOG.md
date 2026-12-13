@@ -24,13 +24,13 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 79 project files since the last release:
+- [kc] kettle-jem/template: updated 86 project files since the last release:
   - code and tests (2)
   - configuration (2)
   - dependencies (43)
-  - documentation (2)
-  - other (11)
-  - workflows (19)
+  - documentation (3)
+  - other (16)
+  - workflows (20)
 
 - Floor rubocop-ruby1_8 at 2.0.9, standard-rubocop-lts at 2.0.15, and rubocop-lts-rspec at 1.0.8
 
