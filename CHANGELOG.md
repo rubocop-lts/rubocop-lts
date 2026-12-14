@@ -33,12 +33,12 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Make the family GitHub Actions pin task request major upgrades.
 
-- [kc] kettle-jem/template: updated 83 project files since the last release:
+- [kc] kettle-jem/template: updated 84 project files since the last release:
   - code and tests (3)
   - configuration (2)
   - dependencies (41)
   - documentation (3)
-  - other (14)
+  - other (15)
   - workflows (20)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
